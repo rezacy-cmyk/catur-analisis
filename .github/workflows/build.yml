@@ -11,7 +11,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Ekstrak proyek ZIP
-        run: unzip -o CaturBantuFloat-Android.zip
+        run: unzip -o SAMDCaturFloat-Android.zip
       - uses: actions/setup-java@v4
         with:
           java-version: '17'
